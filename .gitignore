@@ -2,7 +2,7 @@ front/node_modules/
 front/dist/
 back/.gradle/
 back/build/
+back/bin/
 *.log
 .idea/
 .vscode/
-
